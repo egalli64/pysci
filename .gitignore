@@ -1,5 +1,5 @@
-# multiple venv folders
-/.venv*/
+/.venv/
+/.idea/
 
 *.csv
 !/data/headerless.csv
