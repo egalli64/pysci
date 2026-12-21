@@ -3,7 +3,7 @@ Lightening Strikes Dataset NOAA
 https://www.kaggle.com/datasets/likhari/lightening-strikes-dataset-noaa
 
 Based on EDA using basic data functions with Python
-https://www.coursera.org/learn/go-beyond-the-numbers-translate-data-into-insight/lecture/4k4Vg/eda-using-basic-data-functions-with-python)
+https://www.coursera.org/learn/go-beyond-the-numbers-translate-data-into-insight/lecture/4k4Vg/eda-using-basic-data-functions-with-python
 """
 import pandas as pd
 import matplotlib.pyplot as plt
