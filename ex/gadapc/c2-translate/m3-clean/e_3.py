@@ -6,7 +6,7 @@ https://www.coursera.org/learn/go-beyond-the-numbers-translate-data-into-insight
 """
 import pandas as pd
 
-companies = pd.read_csv("../2-raw/unicorn_companies.csv")
+companies = pd.read_csv("../m2-raw/unicorn_companies.csv")
 print(companies.head())
 print(companies.shape)
 companies.info()
