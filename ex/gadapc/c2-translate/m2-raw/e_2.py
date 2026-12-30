@@ -15,12 +15,9 @@ print(f"Size: {companies.size}, shape: {companies.shape}")
 companies.info()
 print(companies.describe())
 
-# Convert Date Joined to a date
 companies['Date Joined'] = pd.to_datetime(companies['Date Joined'], format="%m/%d/%y")
-companies.info()
-
-# add a 'Year Joined' column
 companies['Year Joined'] = companies['Date Joined'].dt.year
+companies.info()
 companies.head()
 
 # Prepare data for plotting
